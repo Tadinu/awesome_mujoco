@@ -7,13 +7,14 @@
 
 # Studio
 - [MuJoCo Studio](https://mujoco.readthedocs.io/en/stable/studio/index.html) https://github.com/google-deepmind/mujoco/tree/main/studio A Python and C++ SDK for building interactive simulations, research tools, and custom visualizers that run in a native desktop window or in a web browser with no changes to user code
+- [Robot-ish](https://www.youtube.com/@Robot-ish/shorts)
 
 # Playground
 - [MuJoCo Playground](https://playground.mujoco.org) https://github.com/google-deepmind/mujoco_playground <img src="https://img.shields.io/github/stars/google-deepmind/mujoco_playground?style=flat-square&color=yellow"> An open-source library for sim and real robot demos on top of MuJoCo
 - [reaf-sim](https://reaf-sim.readthedocs.io) https://github.com/google-deepmind/reaf-sim <img src="https://img.shields.io/github/stars/google-deepmind/reaf-sim?style=flat-square&color=yellow"> Native MuJoCo environment authoring framework built for robotics
 
 # IN-BROWSER
-- https://live.mujoco.org - https://mujoco.readthedocs.io/en/stable/studio/web_viewers.html
+- https://live.mujoco.org/?model=github:google-deepmind/mujoco/main/model/speculative/newton.xml - https://mujoco.readthedocs.io/en/stable/studio/web_viewers.html
 - https://github.com/mujocolab/mjviser <img src="https://img.shields.io/github/stars/mujocolab/mjviser?style=flat-square&color=yellow">
 - https://github.com/robola-dev/robola <img src="https://img.shields.io/github/stars/robola-dev/robola?style=flat-square&color=yellow"> https://github.com/google-deepmind/mujoco/discussions/2999
 - https://github.com/markusgrotz/mujoco-scene-editor <img src="https://img.shields.io/github/stars/markusgrotz/mujoco-scene-editor?style=flat-square&color=yellow">
@@ -21,6 +22,7 @@
 - https://imchong.github.io/Robot_Learning_Sim2Sim_Online
 
 # WASM
+- https://github.com/Vector-Wangel/MuJoCo-GS-Web <img src="https://img.shields.io/github/stars/Vector-Wangel/MuJoCo-GS-Web?style=flat-square&color=yellow"> - https://worldlabs.ai/labs/showcase/mujoco-gs-web
 - https://github.com/zalo/mujoco_wasm <img src="https://img.shields.io/github/stars/zalo/mujoco_wasm?style=flat-square&color=yellow"> - https://zalo.github.io/mujoco_wasm
 - https://dev.to/googleai/building-a-gemini-powered-robotics-simulator-in-the-browser-with-mujoco-wasm-hjj - [Demo](https://aistudio.google.com/apps/bundled/robotics_franka_pick_and_place)
 
@@ -61,6 +63,8 @@
 - https://github.com/robosimstudio/robosimstudio <img src="https://img.shields.io/github/stars/robosimstudio/robosimstudio?style=flat-square&color=yellow"> An open agentic toolkit for physics-based Real2Sim of Robot Manipulation Tasks
 - https://github.com/argonrobotics-ai/alloy <img src="https://img.shields.io/github/stars/argonrobotics-ai/alloy?style=flat-square&color=yellow"> Multi-material, GPU-parallel physics engine for robot learning (robots, cloth, cables, liquids, sand and soft bodies), built on MuJoCo Warp and Newton. Apache-2.0.
 - https://github.com/asu-iris/comfree_warp <img src="https://img.shields.io/github/stars/asu-iris/comfree_warp?style=flat-square&color=yellow"> A GPU-Parallel analytical contact physics engine based on MjWarp
+  - https://github.com/yifanzhu95/contact_model_study <img src="https://img.shields.io/github/stars/yifanzhu95/contact_model_study?style=flat-square&color=yellow"> A study on contact models for planning
+- https://github.com/martius-lab/lodos <img src="https://img.shields.io/github/stars/martius-lab/lodos?style=flat-square&color=yellow"> A research codebase for running massively parallelized simulations of rigid-body dynamics with contact
 
 # Rollout
 <a id="rollout"/>
@@ -402,36 +406,47 @@ Eg:
 - https://github.com/google-deepmind/mujoco/blob/main/model/balloons/balloons.xml [![](https://img.shields.io/badge/Baloons-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/-PJ6afdETUg) Gravity over-compensation (buoyancy)
 
 ## - Constraints
- - https://mujoco.readthedocs.io/en/stable/computation/index.html#constraint-model
- - https://mujoco.readthedocs.io/en/stable/computation/index.html#constraint-solver
- - [![](https://img.shields.io/badge/connect--and--weld--using--sites-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/kcM_oauk3ZA)
- - [![](https://img.shields.io/badge/Constraint--islands-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/Vc1tq0fFvQA)
- - https://github.com/google-deepmind/mujoco/blob/main/test/engine/testdata/catenary.xml [![](https://img.shields.io/badge/Catenary-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/I2q7D0Vda-A)
- - https://github.com/google-deepmind/mujoco/blob/main/test/engine/testdata/weld.xml
+- https://mujoco.readthedocs.io/en/stable/computation/index.html#constraint-model
+- https://mujoco.readthedocs.io/en/stable/computation/index.html#constraint-solver
+- [![](https://img.shields.io/badge/connect--and--weld--using--sites-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/kcM_oauk3ZA)
+- [![](https://img.shields.io/badge/Constraint--islands-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/Vc1tq0fFvQA)
+- https://github.com/google-deepmind/mujoco/blob/main/test/engine/testdata/catenary.xml [![](https://img.shields.io/badge/Catenary-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/I2q7D0Vda-A)
+- https://github.com/google-deepmind/mujoco/blob/main/test/engine/testdata/weld.xml
 
 ## - Contact
- - [Convex and analytically-invertible dynamics with contacts and constraints: Theory and implementation in MuJoCo, Prof. Todorov](https://www.roboti.us/book/file/TodorovICRA14.pdf)
-  - https://mujoco.readthedocs.io/en/stable/computation/index.html#soft-contact-model
-  - https://mujoco.readthedocs.io/en/stable/computation/index.html#contact constraint type
-  - https://mujoco.readthedocs.io/en/stable/computation/index.html#collision-detection reporting active contacts
-  - https://mujoco.readthedocs.io/en/stable/computation/index.html#friction-cones - https://scaron.info/robotics/friction-cones.html - [impratio](https://github.com/google-deepmind/mujoco/discussions/656): ratio of friction-to-normal contact impedance
+- [Convex and analytically-invertible dynamics with contacts and constraints: Theory and implementation in MuJoCo, Prof. Todorov](https://www.roboti.us/book/file/TodorovICRA14.pdf)
+- https://mujoco.readthedocs.io/en/stable/computation/index.html#soft-contact-model
+- https://mujoco.readthedocs.io/en/stable/computation/index.html#contact constraint type
+- https://mujoco.readthedocs.io/en/stable/computation/index.html#collision-detection reporting active contacts
+- https://mujoco.readthedocs.io/en/stable/computation/index.html#friction-cones - https://scaron.info/robotics/friction-cones.html - [impratio](https://github.com/google-deepmind/mujoco/discussions/656): ratio of friction-to-normal contact impedance
   - https://mujoco.readthedocs.io/en/latest/modeling.html#contact-parameters
   - https://mujoco.readthedocs.io/en/latest/modeling.html#contact-override
- - [![](https://img.shields.io/badge/Surface--Level--Conveyor--Belt-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/PdSdrqhSiZA)
- - https://github.com/WhymustIhaveaname/elastra <img src="https://img.shields.io/github/stars/WhymustIhaveaname/elastra?style=flat-square&color=yellow"> - https://arxiv.org/abs/2611.15112 -> MuJoCo simulation of elastic surfaces such as mattresses and trampolines, for training robot policies
+- [![](https://img.shields.io/badge/Surface--Level--Conveyor--Belt-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/PdSdrqhSiZA)
+- https://github.com/martius-lab/lodos <img src="https://img.shields.io/github/stars/martius-lab/lodos?style=flat-square&color=yellow"> A research codebase for running massively parallelized simulations of rigid-body dynamics with contact
+- https://github.com/WhymustIhaveaname/elastra <img src="https://img.shields.io/github/stars/WhymustIhaveaname/elastra?style=flat-square&color=yellow"> - https://arxiv.org/abs/2611.15112 -> MuJoCo simulation of elastic surfaces such as mattresses and trampolines, for training robot policies
    - https://github.com/yichg/elastra <img src="https://img.shields.io/github/stars/yichg/elastra?style=flat-square&color=yellow">
 
+### - Contact: Speculative
+- https://mujoco.readthedocs.io/en/latest/computation/speculative.html
+- https://github.com/google-deepmind/mujoco/tree/main/model/speculative
+
 ### - Contact: Hydroelastic
- - https://github.com/ubi-agni/mujoco_contact_surfaces <img src="https://img.shields.io/github/stars/ubi-agni/mujoco_contact_surfaces?style=flat-square&color=yellow"> - [Video](https://youtu.be/yD1ngkusXFA)
- - https://github.com/ubi-agni/mujoco_ros_demos/tree/noetic-devel/hydroelastic_contacts <img src="https://img.shields.io/github/stars/ubi-agni/mujoco_ros_demos?style=flat-square&color=yellow">
+- https://github.com/ubi-agni/mujoco_contact_surfaces <img src="https://img.shields.io/github/stars/ubi-agni/mujoco_contact_surfaces?style=flat-square&color=yellow"> - [Video](https://youtu.be/yD1ngkusXFA)
+- https://github.com/ubi-agni/mujoco_ros_demos/tree/noetic-devel/hydroelastic_contacts <img src="https://img.shields.io/github/stars/ubi-agni/mujoco_ros_demos?style=flat-square&color=yellow">
+
+### - Contact: Complementarity
+- https://github.com/asu-iris/comfree_warp <img src="https://img.shields.io/github/stars/asu-iris/comfree_warp?style=flat-square&color=yellow"> A GPU-Parallel analytical contact physics engine based on MjWarp
+  - https://github.com/yifanzhu95/contact_model_study <img src="https://img.shields.io/github/stars/yifanzhu95/contact_model_study?style=flat-square&color=yellow"> A study on contact models for planning
+
+### - Contact: Gradients
+- https://github.com/martius-lab/diffmjx <img src="https://img.shields.io/github/stars/martius-lab/diffmjx?style=flat-square&color=yellow"> Informative contact gradients for MuJoCo XLA
 
 ## - Stability / Performance
- - https://mujoco.readthedocs.io/en/stable/modeling.html#tips-and-tricks
- - https://mujoco.readthedocs.io/en/latest/computation/index.html#sleeping-islands [![](https://img.shields.io/badge/Sleeping--Islands-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vct493lGQ8Q)
- - https://github.com/google-deepmind/mujoco/blob/main/test/engine/testdata/armature_equivalence.xml - [Joint armature](https://mujoco.readthedocs.io/en/stable/XMLreference.html#body-joint)
- - https://github.com/google-deepmind/mujoco/issues/278 Equality constraint bounciness
- - https://github.com/asu-iris/comfree_warp <img src="https://img.shields.io/github/stars/asu-iris/comfree_warp?style=flat-square&color=yellow"> A GPU-Parallel analytical contact physics engine based on MjWarp
- - https://github.com/robosimstudio/robosimstudio <img src="https://img.shields.io/github/stars/robosimstudio/robosimstudio?style=flat-square&color=yellow"> An open agentic toolkit for physics-based Real2Sim of Robot Manipulation Tasks
+- https://mujoco.readthedocs.io/en/stable/modeling.html#tips-and-tricks
+- https://mujoco.readthedocs.io/en/latest/computation/index.html#sleeping-islands [![](https://img.shields.io/badge/Sleeping--Islands-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vct493lGQ8Q)
+- https://github.com/google-deepmind/mujoco/blob/main/test/engine/testdata/armature_equivalence.xml - [Joint armature](https://mujoco.readthedocs.io/en/stable/XMLreference.html#body-joint)
+- https://github.com/google-deepmind/mujoco/issues/278 Equality constraint bounciness
+- https://github.com/robosimstudio/robosimstudio <img src="https://img.shields.io/github/stars/robosimstudio/robosimstudio?style=flat-square&color=yellow"> An open agentic toolkit for physics-based Real2Sim of Robot Manipulation Tasks
 
 # [Actuator](https://mujoco.readthedocs.io/en/latest/XMLreference.html#actuator)
 - https://github.com/google-deepmind/mujoco/tree/main/test/engine/testdata/actuation
@@ -549,22 +564,26 @@ Eg:
   - [![](https://img.shields.io/badge/hzyu17-PCEM--PO-black?style=flat-square&logo=github)](https://github.com/hzyu17/PCEM-PO) <img src="https://img.shields.io/github/stars/hzyu17/PCEM-PO?style=flat-square&color=yellow">
 - https://github.com/vincekurtz/gpc <img src="https://img.shields.io/github/stars/vincekurtz/gpc?style=flat-square&color=yellow"> MJX
 - https://github.com/A2R-Lab/GATO/blob/main/examples/14_mujoco_closed_loop.py <img src="https://img.shields.io/github/stars/A2R-Lab/GATO?style=flat-square&color=yellow"> [CUDA] GPU-Accelerated Trajectory Optimization
+- https://github.com/johnviljoen/cusadi2 <img src="https://img.shields.io/github/stars/johnviljoen/cusadi2?style=flat-square&color=yellow"> MJX + Casadi
+- https://github.com/se-hwan/cusadi <img src="https://img.shields.io/github/stars/se-hwan/cusadi?style=flat-square&color=yellow"> Torch + Casadi
 - https://github.com/malik-group/do-as-i-do <img src="https://img.shields.io/github/stars/malik-group/do-as-i-do?style=flat-square&color=yellow"> MJW
 - https://github.com/iit-DLSLab/mpx <img src="https://img.shields.io/github/stars/iit-DLSLab/mpx?style=flat-square&color=yellow"> [MJX] MPC
 - https://github.com/jrapudg/RTWholeBodyMPPI <img src="https://img.shields.io/github/stars/jrapudg/RTWholeBodyMPPI?style=flat-square&color=yellow"> MJ [rollout](#rollout)
 - https://github.com/bdaiinstitute/judo <img src="https://img.shields.io/github/stars/bdaiinstitute/judo?style=flat-square&color=yellow"> [MuJoCo-C, MjWarp] A hackable sampling-based MPC toolbox
 - https://github.com/LeCAR-Lab/dial-mpc <img src="https://img.shields.io/github/stars/LeCAR-Lab/dial-mpc?style=flat-square&color=yellow"> [MJX] Full-Order Sampling-Based MPC for Torque-Level Locomotion Control via Diffusion-Style Annealing
+- https://github.com/Director-of-G/in_hand_manipulation_2 <img src="https://img.shields.io/github/stars/Director-of-G/in_hand_manipulation_2?style=flat-square&color=yellow"> Robust Model-Based In-Hand Manipulation with Integrated Real-Time Motion-Contact Planning and Tracking
+- https://github.com/yifanzhu95/contact_model_study/blob/main/ContactModelStudy/Drivers/run_episodes.py <img src="https://img.shields.io/github/stars/yifanzhu95/contact_model_study?style=flat-square&color=yellow"> [MJW] A study on contact models for planning (eg: MPPI)
+- https://github.com/asu-iris/Complementarity-Free-Dexterous-Manipulation <img src="https://img.shields.io/github/stars/asu-iris/Complementarity-Free-Dexterous-Manipulation?style=flat-square&color=yellow"> [Casadi] Complementarity-Free Multi-Contact Modeling and Optimization for Dexterous Manipulation
+- https://github.com/asu-iris/ContactSDF <img src="https://img.shields.io/github/stars/asu-iris/ContactSDF?style=flat-square&color=yellow"> [Casadi] Signed Distance Functions as Multi-Contact Models for Dexterous Manipulation
+- https://github.com/asu-iris/HSBC-Robust-Learning <img src="https://img.shields.io/github/stars/asu-iris/HSBC-Robust-Learning?style=flat-square&color=yellow"> [MJX] MPPI + Adam/NaiveLangevin
+- https://github.com/JonasPflaume/IMPACT <img src="https://img.shields.io/github/stars/JonasPflaume/IMPACT?style=flat-square&color=yellow"> [Casadi] An augmented-Lagrangian solver for fast Contact-implicit Trajectory Optimization
+- https://github.com/giulioturrisi/Flywheel-Pendulum-Robot <img src="https://img.shields.io/github/stars/giulioturrisi/Flywheel-Pendulum-Robot?style=flat-square&color=yellow">
+- [Table Tennis Juggling using Model Predictive Control, David Nguyen](https://youtu.be/Hjnrpu2iN20)
+- https://github.com/byu-rad-lab/baloo-mujoco-sim/tree/main/src/baloo_mujoco_sim/controllers/mpc <img src="https://img.shields.io/github/stars/byu-rad-lab/baloo-mujoco-sim?style=flat-square&color=yellow"> multiprocessing-Pool/ThreadPool
 - https://github.com/voltdog/mors_quadruped <img src="https://img.shields.io/github/stars/voltdog/mors_quadruped?style=flat-square&color=yellow"> [CPP] Open-source quadruped robot locomotion framework based on MPC+WBC with vision for suitable foothold selection. Simulated in MuJoCo and ROS2-compatible
 - https://github.com/AKS-Lab-Univertsity-of-Tartu/bimanual_manipulation <img src="https://img.shields.io/github/stars/AKS-Lab-Univertsity-of-Tartu/bimanual_manipulation?style=flat-square&color=yellow"> [CEM in MJX] ROS2 Humble package for dual arm manipulation with the sampling based planner
   - https://github.com/patsyuk03/thesis_2025 <img src="https://img.shields.io/github/stars/patsyuk03/thesis_2025?style=flat-square&color=yellow"> CEM MJX
 - https://github.com/mohakbhardwaj/mjmpc <img src="https://img.shields.io/github/stars/mohakbhardwaj/mjmpc?style=flat-square&color=yellow">
-- https://github.com/asu-iris/comfree_warp <img src="https://img.shields.io/github/stars/asu-iris/comfree_warp?style=flat-square&color=yellow"> [MJW] A GPU-Parallel analytical physics engine with mujoco API compatibility
-- https://github.com/asu-iris/Complementarity-Free-Dexterous-Manipulation <img src="https://img.shields.io/github/stars/asu-iris/Complementarity-Free-Dexterous-Manipulation?style=flat-square&color=yellow"> [Casadi] Complementarity-Free Multi-Contact Modeling and Optimization for Dexterous Manipulation
-- https://github.com/asu-iris/ContactSDF <img src="https://img.shields.io/github/stars/asu-iris/ContactSDF?style=flat-square&color=yellow"> [Casadi] Signed Distance Functions as Multi-Contact Models for Dexterous Manipulation
-- https://github.com/asu-iris/HSBC-Robust-Learning <img src="https://img.shields.io/github/stars/asu-iris/HSBC-Robust-Learning?style=flat-square&color=yellow"> [MJX] MPPI + Adam/NaiveLangevin
-- https://github.com/giulioturrisi/Flywheel-Pendulum-Robot <img src="https://img.shields.io/github/stars/giulioturrisi/Flywheel-Pendulum-Robot?style=flat-square&color=yellow">
-- [Table Tennis Juggling using Model Predictive Control, David Nguyen](https://youtu.be/Hjnrpu2iN20)
-- https://github.com/byu-rad-lab/baloo-mujoco-sim/tree/main/src/baloo_mujoco_sim/controllers/mpc <img src="https://img.shields.io/github/stars/byu-rad-lab/baloo-mujoco-sim?style=flat-square&color=yellow"> multiprocessing-Pool/ThreadPool
 
 <b>MPC: Humanoid </b>
 - Using [pinocchio](https://github.com/stack-of-tasks/pinocchio)
@@ -620,6 +639,7 @@ Eg:
 - https://github.com/RobotControlStack/robot-control-stack <img src="https://img.shields.io/github/stars/RobotControlStack/robot-control-stack?style=flat-square&color=yellow"> A lean, ROS-free sim-to-real framework for training and deploying Vision-Language-Action (VLA) models and RL agents
 - https://github.com/BoosterRobotics/booster_deploy <img src="https://img.shields.io/github/stars/BoosterRobotics/booster_deploy?style=flat-square&color=yellow"> An easy-to-use deployment framework that enables seamlessly running the same policy code in both simulation and on real robots
 - https://github.com/sagecodes/ai-build-and-learn/tree/main/topics/rl-mujoco <img src="https://img.shields.io/github/stars/sagecodes/ai-build-and-learn?style=flat-square&color=yellow">
+- https://github.com/apple-aiml-research/ml-halo/tree/main/tracker/deploy <img src="https://img.shields.io/github/stars/apple-aiml-research/ml-halo?style=flat-square&color=yellow">
 
 ## RL: Arm/Hand
 - https://libero-project.github.io https://github.com/Lifelong-Robot-Learning/LIBERO <img src="https://img.shields.io/github/stars/Lifelong-Robot-Learning/LIBERO?style=flat-square&color=yellow">
@@ -697,6 +717,7 @@ Eg:
   - https://github.com/amazon-far/php_parkour <img src="https://img.shields.io/github/stars/amazon-far/php_parkour?style=flat-square&color=yellow">
     - https://github.com/yhx1203/parkour_mjlab <img src="https://img.shields.io/github/stars/yhx1203/parkour_mjlab?style=flat-square&color=yellow">
   - https://github.com/lok-i/orcs <img src="https://img.shields.io/github/stars/lok-i/orcs?style=flat-square&color=yellow">
+- https://github.com/apple-aiml-research/ml-halo <img src="https://img.shields.io/github/stars/apple-aiml-research/ml-halo?style=flat-square&color=yellow">
 - https://github.com/ccrpRepo/wbc_fsm <img src="https://img.shields.io/github/stars/ccrpRepo/wbc_fsm?style=flat-square&color=yellow">
 - https://github.com/goncalog/ai-robotics <img src="https://img.shields.io/github/stars/goncalog/ai-robotics?style=flat-square&color=yellow">
 - https://github.com/TokyoRobotics/torobo_mujoco <img src="https://img.shields.io/github/stars/TokyoRobotics/torobo_mujoco?style=flat-square&color=yellow">
@@ -758,6 +779,7 @@ Eg:
   - https://github.com/jeongeun980906/lerobot-mujoco-tutorial <img src="https://img.shields.io/github/stars/jeongeun980906/lerobot-mujoco-tutorial?style=flat-square&color=yellow">ACT (Action-Chunking-Transformer)
 - https://github.com/ir-lab/bimanual-imitation <img src="https://img.shields.io/github/stars/ir-lab/bimanual-imitation?style=flat-square&color=yellow">
 - https://github.com/RobotControlStack/duobench <img src="https://img.shields.io/github/stars/RobotControlStack/duobench?style=flat-square&color=yellow">
+- https://github.com/apple-aiml-research/ml-halo <img src="https://img.shields.io/github/stars/apple-aiml-research/ml-halo?style=flat-square&color=yellow">
 - https://github.com/NVlabs/Optimus <img src="https://img.shields.io/github/stars/NVlabs/Optimus?style=flat-square&color=yellow">
 - https://github.com/princeton-vl/FetchBench-Imit <img src="https://img.shields.io/github/stars/princeton-vl/FetchBench-Imit?style=flat-square&color=yellow">
 - https://github.com/yzqin/dexmv-learn <img src="https://img.shields.io/github/stars/yzqin/dexmv-learn?style=flat-square&color=yellow">
@@ -867,12 +889,14 @@ with Xvfb(width=720, height=4801080) as xvfb: # -> xvfb will delete its own lock
     - https://nvlabs.github.io/curobo/latest/reference/sphere_fitting.html
   - https://github.com/HIRO-group/MorphIt-1 <img src="https://img.shields.io/github/stars/HIRO-group/MorphIt-1?style=flat-square&color=yellow">
   - https://github.com/IRMV-Manipulation-Group/SpherizedURDFGenerator <img src="https://img.shields.io/github/stars/IRMV-Manipulation-Group/SpherizedURDFGenerator?style=flat-square&color=yellow">
+- https://github.com/martius-lab/lodos <img src="https://img.shields.io/github/stars/martius-lab/lodos?style=flat-square&color=yellow"> A research codebase for running massively parallelized simulations of rigid-body dynamics with collision detection
 
 ## - Force
 - https://github.com/google-deepmind/mujoco/issues/1597
 - https://github.com/google-deepmind/mujoco/discussions/2006
 
 ## - Tactile/Touch
+- [Robot-ish: Why robot hands need touch | How a model reads tactile sensors](https://youtube.com/shorts/R_aI8dILSNk)
 - https://mujoco.readthedocs.io/en/stable/XMLreference.html#sensor-tactile
 - https://github.com/google-deepmind/mujoco/tree/main/model/tactile
 - https://github.com/google-deepmind/mujoco/test/plugin/sensor/testdata/touch_grid_test.xml [![](https://img.shields.io/badge/Touch--grid--sensor--plugin-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/hqIMTNGaLF4)
