@@ -604,6 +604,7 @@ Eg:
 - https://robocasa.ai - https://github.com/robocasa/robocasa <img src="https://img.shields.io/github/stars/robocasa/robocasa?style=flat-square&color=yellow">
 - https://allenai.org/embodied-ai - https://github.com/allenai/molmospaces <img src="https://img.shields.io/github/stars/allenai/molmospaces?style=flat-square&color=yellow">
 - https://zero2robot.com - https://github.com/kaushikb11/zero2robot <img src="https://img.shields.io/github/stars/kaushikb11/zero2robot?style=flat-square&color=yellow"> - https://github.com/google-deepmind/mujoco/discussions/3398
+- https://github.com/fendouai/awesome-embodied-ai - Curated index of robot-learning simulation tools, datasets, models and benchmarks.
 - https://robosimstudio.github.io - https://github.com/robosimstudio/robosimstudio <img src="https://img.shields.io/github/stars/robosimstudio/robosimstudio?style=flat-square&color=yellow">
 
 # Reinforcement Learning (RL in Brax, dm_control, Mujoco Playground, mjlab, gymnasium, etc.)
