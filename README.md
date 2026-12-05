@@ -7,6 +7,10 @@
 
 # Studio
 - [MuJoCo Studio](https://mujoco.readthedocs.io/en/stable/studio/index.html) https://github.com/google-deepmind/mujoco/tree/main/studio A Python and C++ SDK for building interactive simulations, research tools, and custom visualizers that run in a native desktop window or in a web browser with no changes to user code
+  -> Possibly used together with:
+  - [Google Colab](https://colab.research.google.com/github/googlecolab/colabtools/blob/master/notebooks/colab-github-demo.ipynb)
+  - [Github Codespaces](https://github.com/features/codespaces)
+  - [HuggingFace Spaces](https://huggingface.co/docs/hub/spaces-overview)
 - [Robot-ish](https://www.youtube.com/@Robot-ish/shorts)
 
 # Playground
@@ -16,6 +20,8 @@
 # IN-BROWSER
 - https://live.mujoco.org/?model=github:google-deepmind/mujoco/main/model/speculative/newton.xml - https://mujoco.readthedocs.io/en/stable/studio/web_viewers.html
 - https://github.com/mujocolab/mjviser <img src="https://img.shields.io/github/stars/mujocolab/mjviser?style=flat-square&color=yellow">
+- https://urdfbase.com/mujoco
+- https://armor.dc-engineer.com/gallery
 - https://github.com/robola-dev/robola <img src="https://img.shields.io/github/stars/robola-dev/robola?style=flat-square&color=yellow"> https://github.com/google-deepmind/mujoco/discussions/2999
 - https://github.com/markusgrotz/mujoco-scene-editor <img src="https://img.shields.io/github/stars/markusgrotz/mujoco-scene-editor?style=flat-square&color=yellow">
 - https://imchong.github.io/Robot_Retarget_Online - https://github.com/ImChong/Robot_Retarget_Online <img src="https://img.shields.io/github/stars/ImChong/Robot_Retarget_Online?style=flat-square&color=yellow">
@@ -48,6 +54,7 @@
 - https://github.com/martius-lab/diffmjx <img src="https://img.shields.io/github/stars/martius-lab/diffmjx?style=flat-square&color=yellow"> Informative contact gradients for MuJoCo XLA
 - https://github.com/martius-lab/mjx_diffrax <img src="https://img.shields.io/github/stars/martius-lab/mjx_diffrax?style=flat-square&color=yellow"> Adaptive time integration for MuJoCo MJX using diffrax
 - https://github.com/OpenSCvx/OpenSCvx/blob/main/openscvx/integrations/mjx.py <img src="https://img.shields.io/github/stars/OpenSCvx/OpenSCvx?style=flat-square&color=yellow"> A general python-based successive convexification implementation which uses a JAX backend
+- https://github.com/johnviljoen/cusadi2 <img src="https://img.shields.io/github/stars/johnviljoen/cusadi2?style=flat-square&color=yellow"> MJX + XLA + Casadi
 
 ## MJW/WARP
 - https://mujoco.readthedocs.io/en/stable/mjwarp
@@ -115,6 +122,8 @@
 - https://github.com/deepmind/mujoco_menagerie <img src="https://img.shields.io/github/stars/deepmind/mujoco_menagerie?style=flat-square&color=yellow">
 - https://www.roboti.us/forum/index.php?resources
 - https://www.worldlabs.ai
+- https://urdfbase.com
+- https://armor.dc-engineer.com/gallery
 - https://github.com/ROBOTIS-GIT/robotis_mujoco_menagerie <img src="https://img.shields.io/github/stars/ROBOTIS-GIT/robotis_mujoco_menagerie?style=flat-square&color=yellow">
 - https://github.com/vikashplus/simhive <img src="https://img.shields.io/github/stars/vikashplus/simhive?style=flat-square&color=yellow">
 - https://github.com/vikashplus/object_sim <img src="https://img.shields.io/github/stars/vikashplus/object_sim?style=flat-square&color=yellow">
@@ -361,6 +370,7 @@ Eg:
 - https://github.com/chungmin99/pyroki <img src="https://img.shields.io/github/stars/chungmin99/pyroki?style=flat-square&color=yellow">
   - https://github.com/CoMMALab/pyroffi <img src="https://img.shields.io/github/stars/CoMMALab/pyroffi?style=flat-square&color=yellow">
 - https://github.com/StanfordASL/frax <img src="https://img.shields.io/github/stars/StanfordASL/frax?style=flat-square&color=yellow">
+- https://github.com/Phylliade/ikpy <img src="https://img.shields.io/github/stars/Phylliade/ikpy?style=flat-square&color=yellow">
 - https://github.com/uwgraphics/relaxed_ik_mujoco <img src="https://img.shields.io/github/stars/uwgraphics/relaxed_ik_mujoco?style=flat-square&color=yellow">
 - https://alefram.github.io/posts/Basic-inverse-kinematics-in-Mujoco [![](https://img.shields.io/badge/Alefram-Inverse--Kinematics-gray?style=flat-square&logo=googlecolab)](https://github.com/alefram/blog-notebooks/blob/main/inverse_kinematics.ipynb)
 - https://github.com/ARISE-Initiative/robosuite/blob/master/robosuite/utils/ik_utils.py <img src="https://img.shields.io/github/stars/ARISE-Initiative/robosuite?style=flat-square&color=yellow">
@@ -418,7 +428,9 @@ Eg:
 - https://mujoco.readthedocs.io/en/stable/computation/index.html#soft-contact-model
 - https://mujoco.readthedocs.io/en/stable/computation/index.html#contact constraint type
 - https://mujoco.readthedocs.io/en/stable/computation/index.html#collision-detection reporting active contacts
-- https://mujoco.readthedocs.io/en/stable/computation/index.html#friction-cones - https://scaron.info/robotics/friction-cones.html - [impratio](https://github.com/google-deepmind/mujoco/discussions/656): ratio of friction-to-normal contact impedance
+- https://mujoco.readthedocs.io/en/stable/computation/index.html#friction-cones - [impratio](https://github.com/google-deepmind/mujoco/discussions/656): ratio of friction-to-normal contact impedance
+  - https://scaron.info/robotics/friction-cones.html
+  - https://scaron.info/robotics/wrench-friction-cones.html
   - https://mujoco.readthedocs.io/en/latest/modeling.html#contact-parameters
   - https://mujoco.readthedocs.io/en/latest/modeling.html#contact-override
 - [![](https://img.shields.io/badge/Surface--Level--Conveyor--Belt-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/PdSdrqhSiZA)
@@ -437,6 +449,8 @@ Eg:
 ### - Contact: Complementarity
 - https://github.com/asu-iris/comfree_warp <img src="https://img.shields.io/github/stars/asu-iris/comfree_warp?style=flat-square&color=yellow"> A GPU-Parallel analytical contact physics engine based on MjWarp
   - https://github.com/yifanzhu95/contact_model_study <img src="https://img.shields.io/github/stars/yifanzhu95/contact_model_study?style=flat-square&color=yellow"> A study on contact models for planning
+- https://github.com/martius-lab/lodos <img src="https://img.shields.io/github/stars/martius-lab/lodos?style=flat-square&color=yellow"> A research codebase for running massively parallelized simulations of rigid-body dynamics with collision detection
+  - [A Tutorial on Complementarity-Based Contact Models for Robotics, Onur Beker, et al](https://arxiv.org/abs/2611.26600)
 
 ### - Contact: Gradients
 - https://github.com/martius-lab/diffmjx <img src="https://img.shields.io/github/stars/martius-lab/diffmjx?style=flat-square&color=yellow"> Informative contact gradients for MuJoCo XLA
