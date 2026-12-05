@@ -48,6 +48,7 @@
 - https://github.com/martius-lab/diffmjx <img src="https://img.shields.io/github/stars/martius-lab/diffmjx?style=flat-square&color=yellow"> Informative contact gradients for MuJoCo XLA
 - https://github.com/martius-lab/mjx_diffrax <img src="https://img.shields.io/github/stars/martius-lab/mjx_diffrax?style=flat-square&color=yellow"> Adaptive time integration for MuJoCo MJX using diffrax
 - https://github.com/OpenSCvx/OpenSCvx/blob/main/openscvx/integrations/mjx.py <img src="https://img.shields.io/github/stars/OpenSCvx/OpenSCvx?style=flat-square&color=yellow"> A general python-based successive convexification implementation which uses a JAX backend
+- https://github.com/johnviljoen/cusadi2 <img src="https://img.shields.io/github/stars/johnviljoen/cusadi2?style=flat-square&color=yellow"> MJX + XLA + Casadi
 
 ## MJW/WARP
 - https://mujoco.readthedocs.io/en/stable/mjwarp
