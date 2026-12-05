@@ -48,6 +48,7 @@
 - https://github.com/martius-lab/diffmjx <img src="https://img.shields.io/github/stars/martius-lab/diffmjx?style=flat-square&color=yellow"> Informative contact gradients for MuJoCo XLA
 - https://github.com/martius-lab/mjx_diffrax <img src="https://img.shields.io/github/stars/martius-lab/mjx_diffrax?style=flat-square&color=yellow"> Adaptive time integration for MuJoCo MJX using diffrax
 - https://github.com/OpenSCvx/OpenSCvx/blob/main/openscvx/integrations/mjx.py <img src="https://img.shields.io/github/stars/OpenSCvx/OpenSCvx?style=flat-square&color=yellow"> A general python-based successive convexification implementation which uses a JAX backend
+- https://github.com/johnviljoen/cusadi2 <img src="https://img.shields.io/github/stars/johnviljoen/cusadi2?style=flat-square&color=yellow"> MJX + XLA + Casadi
 
 ## MJW/WARP
 - https://mujoco.readthedocs.io/en/stable/mjwarp
@@ -437,6 +438,8 @@ Eg:
 ### - Contact: Complementarity
 - https://github.com/asu-iris/comfree_warp <img src="https://img.shields.io/github/stars/asu-iris/comfree_warp?style=flat-square&color=yellow"> A GPU-Parallel analytical contact physics engine based on MjWarp
   - https://github.com/yifanzhu95/contact_model_study <img src="https://img.shields.io/github/stars/yifanzhu95/contact_model_study?style=flat-square&color=yellow"> A study on contact models for planning
+- https://github.com/martius-lab/lodos <img src="https://img.shields.io/github/stars/martius-lab/lodos?style=flat-square&color=yellow"> A research codebase for running massively parallelized simulations of rigid-body dynamics with collision detection
+  - [A Tutorial on Complementarity-Based Contact Models for Robotics, Onur Beker, et al](https://arxiv.org/abs/2611.26600)
 
 ### - Contact: Gradients
 - https://github.com/martius-lab/diffmjx <img src="https://img.shields.io/github/stars/martius-lab/diffmjx?style=flat-square&color=yellow"> Informative contact gradients for MuJoCo XLA
