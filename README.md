@@ -797,6 +797,7 @@ Eg:
 - https://github.com/GalaxyGeneralRobotics/LATENT <img src="https://img.shields.io/github/stars/GalaxyGeneralRobotics/LATENT?style=flat-square&color=yellow">
 - https://github.com/rsamf/add-gym <img src="https://img.shields.io/github/stars/rsamf/add-gym?style=flat-square&color=yellow">
 - https://github.com/LeCAR-Lab/HDMI/tree/mjlab <img src="https://img.shields.io/github/stars/LeCAR-Lab/HDMI?style=flat-square&color=yellow">
+- https://github.com/guma-robots/unitree-box-carrying-bench <img src="https://img.shields.io/github/stars/guma-robots/unitree-box-carrying-bench?style=flat-square&color=yellow">
 
 # Teleoperation/Motion-Tracking/Retargeting
 
