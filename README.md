@@ -805,6 +805,8 @@ Eg:
 - https://github.com/NYU-robot-learning/DIME-Models https://github.com/NYU-robot-learning/dime_env <img src="https://img.shields.io/github/stars/NYU-robot-learning/DIME-Models?style=flat-square&color=yellow">
 - https://github.com/zerchen/vividex_mujoco <img src="https://img.shields.io/github/stars/zerchen/vividex_mujoco?style=flat-square&color=yellow">
 
+- https://github.com/CLICKPCLICK/modo-sim <img src="https://img.shields.io/github/stars/CLICKPCLICK/modo-sim?style=flat-square&color=yellow"> Push-T and Push-L tasks (Gymnasium), expert datasets, Diffusion Policy baseline, and a benchmark that checks whether learned world models rank policies like physics
+
 ## Imitation Learning (IL): Humanoid Loco-Manipulation
 - https://github.com/GalaxyGeneralRobotics/LATENT <img src="https://img.shields.io/github/stars/GalaxyGeneralRobotics/LATENT?style=flat-square&color=yellow">
 - https://github.com/rsamf/add-gym <img src="https://img.shields.io/github/stars/rsamf/add-gym?style=flat-square&color=yellow">
