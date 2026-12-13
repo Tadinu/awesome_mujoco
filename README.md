@@ -37,9 +37,12 @@
 - https://mujoco.readthedocs.io/en/stable/python.html#named-access
 - [![](https://img.shields.io/badge/MJ-Tutorial-gray?style=flat-square&logo=googlecolab)](https://github.com/google-deepmind/mujoco/blob/main/python/tutorial.ipynb)
 - https://pab47.github.io/mujocopy.html
+- https://github.com/tayalmanan28/MuJoCo-Tutorial <img src="https://img.shields.io/github/stars/tayalmanan28/MuJoCo-Tutorial?style=flat-square&color=yellow">
 - https://github.com/joonhyung-lee/mujoco-py-usage <img src="https://img.shields.io/github/stars/joonhyung-lee/mujoco-py-usage?style=flat-square&color=yellow">
 - https://github.com/joonhyung-lee/mujoco-robotics-usage <img src="https://img.shields.io/github/stars/joonhyung-lee/mujoco-robotics-usage?style=flat-square&color=yellow">
 - https://github.com/sjchoi86/yet-another-mujoco-tutorial-v3 <img src="https://img.shields.io/github/stars/sjchoi86/yet-another-mujoco-tutorial-v3?style=flat-square&color=yellow">
+  - https://github.com/sjchoi86/little-complex-mujoco-usage <img src="https://img.shields.io/github/stars/sjchoi86/little-complex-mujoco-usage?style=flat-square&color=yellow">
+- https://github.com/HaoxiangYou/MujocoTutorials <img src="https://img.shields.io/github/stars/HaoxiangYou/MujocoTutorials?style=flat-square&color=yellow">
 - https://github.com/Albusgive/mujoco_learning <img src="https://img.shields.io/github/stars/Albusgive/mujoco_learning?style=flat-square&color=yellow">
 
 # MJX/JAX
@@ -56,7 +59,7 @@
 - https://github.com/OpenSCvx/OpenSCvx/blob/main/openscvx/integrations/mjx.py <img src="https://img.shields.io/github/stars/OpenSCvx/OpenSCvx?style=flat-square&color=yellow"> A general python-based successive convexification implementation which uses a JAX backend
 - https://github.com/johnviljoen/cusadi2 <img src="https://img.shields.io/github/stars/johnviljoen/cusadi2?style=flat-square&color=yellow"> MJX + XLA + Casadi
 
-## MJW/WARP
+# MJW/WARP
 - https://mujoco.readthedocs.io/en/stable/mjwarp
 - [![](https://img.shields.io/badge/MJW-Tutorial-gray?style=flat-square&logo=googlecolab)](https://github.com/google-deepmind/mujoco_warp/blob/main/notebooks/tutorial.ipynb)
 - https://github.com/google-deepmind/mujoco_warp <img src="https://img.shields.io/github/stars/google-deepmind/mujoco_warp?style=flat-square&color=yellow">
@@ -79,6 +82,13 @@
 - https://mujoco.readthedocs.io/en/stable/python.html#pyrollout
 - https://mujoco.readthedocs.io/en/latest/python.html#code-sample-open-loop-rollout
 - [![](https://img.shields.io/badge/MJ-Rollout-gray?style=flat-square&logo=googlecolab)](https://github.com/google-deepmind/mujoco/blob/main/python/rollout.ipynb)
+
+## Rollout: Batch
+- https://github.com/kevinzakka/mjbatch <img src="https://img.shields.io/github/stars/kevinzakka/mjbatch?style=flat-square&color=yellow"> already integrated into MJ
+  - https://mujoco.readthedocs.io/en/stable/python.html#batch
+  - https://mujoco.readthedocs.io/en/stable/programming/simulation.html#sibatch
+  - https://mujoco.readthedocs.io/en/stable/APIreference/APIfunctions.html#batchedsimulation
+  - https://github.com/tailong-wu/microduck-mjbatch <img src="https://img.shields.io/github/stars/tailong-wu/microduck-mjbatch?style=flat-square&color=yellow">
 
 # MJCF
 - [Model editing](https://mujoco.readthedocs.io/en/stable/python.html#model-editing) - [Relationship to PyMJCF & binding](https://mujoco.readthedocs.io/en/stable/python.html#relationship-to-pymjcf-and-bind)
@@ -138,6 +148,7 @@
 - https://github.com/microcosmAI/PITA-Procedural-and-Iterative-Terrain-Assembly <img src="https://img.shields.io/github/stars/microcosmAI/PITA-Procedural-and-Iterative-Terrain-Assembly?style=flat-square&color=yellow"> - [Paper](https://cogsci-journal.uni-osnabrueck.de/pita)
 - https://github.com/Rhoban/onshape-to-robot <img src="https://img.shields.io/github/stars/rhoban/onshape-to-robot?style=flat-square&color=yellow">
   - https://github.com/rhoban/onshape-to-robot-examples <img src="https://img.shields.io/github/stars/rhoban/onshape-to-robot-examples?style=flat-square&color=yellow">
+- https://github.com/joonhyung-lee/fmb-mujoco <img src="https://img.shields.io/github/stars/joonhyung-lee/fmb-mujoco?style=flat-square&color=yellow"> Functional Manipulation Benchmark (FMB)
 
 ### - Models: Programming Update
 - https://mujoco.readthedocs.io/en/latest/programming/simulation.html#mjmodel-changes - [Issue](https://github.com/google-deepmind/mujoco_warp/issues/893)
@@ -194,6 +205,9 @@ Eg:
 - [Jaco-ADA](https://github.com/personalrobotics/ada_assets) - [ADA](https://robotfeeding.io)
   - https://github.com/personalrobotics/ada_mj <img src="https://img.shields.io/github/stars/personalrobotics/ada_mj?style=flat-square&color=yellow">
 - [I2RT](https://github.com/i2rt-robotics/i2rt/tree/main/examples/control_with_mujoco) <img src="https://img.shields.io/github/stars/i2rt-robotics/i2rt?style=flat-square&color=yellow">
+- [Flexiv](https://github.com/flexivrobotics/flexiv_sim_assets) <img src="https://img.shields.io/github/stars/flexivrobotics/flexiv_sim_assets?style=flat-square&color=yellow">
+  - [Flexiv Sim MJ](https://github.com/flexivrobotics/flexiv_sim_mujoco) <img src="https://img.shields.io/github/stars/flexivrobotics/flexiv_sim_mujoco?style=flat-square&color=yellow">
+- [ROBROS](https://github.com/ziwon-park/Mujoco_RobotArm) <img src="https://img.shields.io/github/stars/ziwon-park/Mujoco_RobotArm?style=flat-square&color=yellow">
 
 ### - Models: Bimanual
 - https://github.com/google-deepmind/mujoco_menagerie/tree/main/aloha - https://aloha-2.github.io
@@ -337,7 +351,9 @@ Eg:
 - https://github.com/google-deepmind/mujoco/blob/main/python/mujoco/minimize.py
 - [![](https://img.shields.io/badge/MJ-Least--Squares-gray?style=flat-square&logo=googlecolab)](https://github.com/google-deepmind/mujoco/blob/main/python/least_squares.ipynb)
 - https://github.com/google-deepmind/mujoco_mpc/blob/main/docs/DIRECT.md
-- https://github.com/OpenSCvx/OpenSCvx/blob/main/openscvx/integrations/mjx.py
+- https://github.com/kevinzakka/mjbatch <img src="https://img.shields.io/github/stars/kevinzakka/mjbatch?style=flat-square&color=yellow">
+- https://github.com/OpenSCvx/OpenSCvx/blob/main/openscvx/integrations/mjx.py <img src="https://img.shields.io/github/stars/OpenSCvx/OpenSCvx?style=flat-square&color=yellow">
+- https://github.com/HaoxiangYou/MujocoTutorials/blob/main/optimization.ipynb <img src="https://img.shields.io/github/stars/HaoxiangYou/MujocoTutorials?style=flat-square&color=yellow">
 
 # System identification
 - https://mujoco.readthedocs.io/en/stable/python.html#pysysid
@@ -346,6 +362,7 @@ Eg:
   - https://github.com/google-deepmind/mujoco_playground/tree/main/mujoco_playground/tasks/sysid Fitting simulated joint dynamics to logged hardware trajectories via `mujoco.sysid`
 - https://github.com/based-robotics/mujoco-sysid <img src="https://img.shields.io/github/stars/based-robotics/mujoco-sysid?style=flat-square&color=yellow">
 - https://github.com/WhymustIhaveaname/R4R <img src="https://img.shields.io/github/stars/WhymustIhaveaname/R4R?style=flat-square&color=yellow"> - https://arxiv.org/abs/2607.24079 -> Effective PD gains and joint inertia that depend on the simulation timestep, tested in MuJoCo, MuJoCo Warp and Isaac Sim
+- https://github.com/kevinzakka/mjbatch/blob/main/examples/rizon_inertia.py <img src="https://img.shields.io/github/stars/kevinzakka/mjbatch?style=flat-square&color=yellow"> Damped Gauss–Newton fits a Rizon arm's inertial parameters to synthetic motion data
 
 # Hardware compatibility
 - https://github.com/google-deepmind/dm_robotics <img src="https://img.shields.io/github/stars/google-deepmind/dm_robotics?style=flat-square&color=yellow"> C++, Python
@@ -357,10 +374,13 @@ Eg:
 
 # Kinematics
 - https://mujoco.readthedocs.io/en/stable/programming/simulation.html#jacobians
-- [![](https://img.shields.io/badge/MJ-Inverse--Kinematics-gray?style=flat-square&logo=googlecolab)](https://colab.research.google.com/github/google-deepmind/mujoco/blob/main/python/least_squares.ipynb#scrollTo=hadCo2CTe_T7)
+- [![](https://img.shields.io/badge/MJ-Least-Squares-gray?style=flat-square&logo=googlecolab)](https://colab.research.google.com/github/google-deepmind/mujoco/blob/main/python/least_squares.ipynb#scrollTo=hadCo2CTe_T7)
 - https://github.com/google-deepmind/mujoco/issues/222
 - https://github.com/google-deepmind/mujoco/discussions/378
 - https://github.com/deepmind/dm_control/blob/main/dm_control/utils/inverse_kinematics.py <img src="https://img.shields.io/github/stars/deepmind/dm_control?style=flat-square&color=yellow">
+- https://github.com/jhavl/dkt/blob/main/Part%201/4%20Numerical%20Inverse%20Kinematics.ipynb <img src="https://img.shields.io/github/stars/jhavl/dkt?style=flat-square&color=yellow">
+  - https://github.com/jhavl/dkt/blob/main/Part%202/6%20Advanced%20Numerical%20Inverse%20Kinematics.ipynb
+- https://alefram.github.io/posts/Basic-inverse-kinematics-in-Mujoco [![](https://img.shields.io/badge/Alefram-Inverse--Kinematics-gray?style=flat-square&logo=googlecolab)](https://github.com/alefram/blog-notebooks/blob/main/inverse_kinematics.ipynb)
 - https://scaron.info/robotics/differential-inverse-kinematics.html - https://manipulation.csail.mit.edu/pick.html#jacobian
 - [MJ Gauss-Newton IK](https://github.com/Joohwan-Seo/GUFIC_mujoco/blob/main/gufic_env/utils/robot_state.py#L190)
 - https://github.com/kevinzakka/mink - https://github.com/kevinzakka/mink/issues/2 <img src="https://img.shields.io/github/stars/kevinzakka/mink?style=flat-square&color=yellow">
@@ -372,7 +392,6 @@ Eg:
 - https://github.com/StanfordASL/frax <img src="https://img.shields.io/github/stars/StanfordASL/frax?style=flat-square&color=yellow">
 - https://github.com/Phylliade/ikpy <img src="https://img.shields.io/github/stars/Phylliade/ikpy?style=flat-square&color=yellow">
 - https://github.com/uwgraphics/relaxed_ik_mujoco <img src="https://img.shields.io/github/stars/uwgraphics/relaxed_ik_mujoco?style=flat-square&color=yellow">
-- https://alefram.github.io/posts/Basic-inverse-kinematics-in-Mujoco [![](https://img.shields.io/badge/Alefram-Inverse--Kinematics-gray?style=flat-square&logo=googlecolab)](https://github.com/alefram/blog-notebooks/blob/main/inverse_kinematics.ipynb)
 - https://github.com/ARISE-Initiative/robosuite/blob/master/robosuite/utils/ik_utils.py <img src="https://img.shields.io/github/stars/ARISE-Initiative/robosuite?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/IK--using--Nonlinear--Optimization-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/qMRUxFexKUc)
 - https://github.com/TrossenRobotics/trossen_arm_mujoco <img src="https://img.shields.io/github/stars/TrossenRobotics/trossen_arm_mujoco?style=flat-square&color=yellow">
@@ -391,6 +410,7 @@ Eg:
   - https://manipulation.csail.mit.edu/spatial.html
 - [![](https://img.shields.io/badge/Fluttering--card-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/nljr0X79vI0) [Ellipsoidal fluid model](https://mujoco.readthedocs.io/en/latest/computation/fluid.html)
 - https://github.com/commanderxa/alphalabs <img src="https://img.shields.io/github/stars/commanderxa/alphalabs?style=flat-square&color=yellow">
+- https://github.com/alchemyst/Dynamics-and-Control <img src="https://img.shields.io/github/stars/alchemyst/Dynamics-and-Control?style=flat-square&color=yellow">
 - [Simulating box impact dynamics in MuJoCo](https://pure.tue.nl/ws/portalfiles/portal/212923254/1462253_Impacts_in_MuJoCo.pdf)
 - https://www.danaukes.com/work-blog/2024-03-11-double-pendulum-inverse
 - https://www.kwesirutledge.info/thoughts/mujoco1
@@ -412,8 +432,10 @@ Eg:
 ## - Gravity compensation
 - https://mujoco.readthedocs.io/en/stable/XMLreference.html#body-gravcomp -> mjData.qfrc_passive
 - https://mujoco.readthedocs.io/en/stable/XMLreference.html#body-joint-actuatorgravcomp -> mjData.qfrc_actuator
-- [![](https://img.shields.io/badge/Gravity-compensation-gray?style=flat-square&logo=googlecolab)](https://colab.research.google.com/drive/1zlsplgSyk59hxnw3kOJMIxAXuwxXqOHD)
+- [![](https://img.shields.io/badge/Gravity-compensation-gray?style=flat-square&logo=googlecolab)](https://colab.research.google.com/drive/1zlsplgSyk59hxnw3kOJMIxAXuwxXqOHD) [Kevin Zakka's X post](https://x.com/kevin_zakka/status/1841215609754853869)
 - https://github.com/google-deepmind/mujoco/blob/main/model/balloons/balloons.xml [![](https://img.shields.io/badge/Baloons-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/-PJ6afdETUg) Gravity over-compensation (buoyancy)
+- https://github.com/kyrovia/gravity_comp <img src="https://img.shields.io/github/stars/kyrovia/gravity_comp?style=flat-square&color=yellow"> 
+- https://github.com/NVlabs/Fabrics/blob/main/src/fabrics_sim/visualization/gravity_compensator.py <img src="https://img.shields.io/github/stars/NVlabs/Fabrics?style=flat-square&color=yellow"> In Warp
 
 ## - Constraints
 - https://mujoco.readthedocs.io/en/stable/computation/index.html#constraint-model
@@ -433,6 +455,7 @@ Eg:
   - https://scaron.info/robotics/wrench-friction-cones.html
   - https://mujoco.readthedocs.io/en/latest/modeling.html#contact-parameters
   - https://mujoco.readthedocs.io/en/latest/modeling.html#contact-override
+- [Capstan friction in pulleys](https://mujoco.readthedocs.io/en/stable/modeling.html#ccapstan) - [XML](https://github.com/google-deepmind/mujoco/tree/main/model/tendon) - [Video](https://www.youtube.com/watch?v=bOz-b5bSbcM)
 - [![](https://img.shields.io/badge/Surface--Level--Conveyor--Belt-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/PdSdrqhSiZA)
 - https://github.com/martius-lab/lodos <img src="https://img.shields.io/github/stars/martius-lab/lodos?style=flat-square&color=yellow"> A research codebase for running massively parallelized simulations of rigid-body dynamics with contact
 - https://github.com/WhymustIhaveaname/elastra <img src="https://img.shields.io/github/stars/WhymustIhaveaname/elastra?style=flat-square&color=yellow"> - https://arxiv.org/abs/2611.15112 -> MuJoCo simulation of elastic surfaces such as mattresses and trampolines, for training robot policies
@@ -464,6 +487,7 @@ Eg:
 
 # [Actuator](https://mujoco.readthedocs.io/en/latest/XMLreference.html#actuator)
 - https://github.com/google-deepmind/mujoco/tree/main/test/engine/testdata/actuation
+- https://github.com/lvjonok/mujoco-actuators-types <img src="https://img.shields.io/github/stars/lvjonok/mujoco-actuators-types?style=flat-square&color=yellow"> Actuators changed at runtime.
 - [Stateless actuators](https://mujoco.readthedocs.io/en/stable/computation/index.html#general-framework:~:text=generalized%20forces%20directly%20(-,stateless,-actuators)%2C%20or%20affect)
 - [Stateful actuators](https://mujoco.readthedocs.io/en/stable/computation/index.html#stateful-actuators)
 - [![](https://img.shields.io/badge/Actuator--group--toggling-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/H9qG9Zf2W44)
@@ -494,7 +518,10 @@ Eg:
 - https://github.com/bdaiinstitute/jacta-manipulation <img src="https://img.shields.io/github/stars/bdaiinstitute/jacta-manipulation?style=flat-square&color=yellow"> Dexterous + Whole-body planning
 - https://github.com/adlarkin/mjpl <img src="https://img.shields.io/github/stars/adlarkin/mjpl?style=flat-square&color=yellow"> utilizing [mink](https://github.com/kevinzakka/mink)
 - https://github.com/wisdomagboh/multi-object-grasping <img src="https://img.shields.io/github/stars/wisdomagboh/multi-object-grasping?style=flat-square&color=yellow"> https://sites.google.com/view/multi-object-grasping
-- https://github.com/personalrobotics/sscbirrt <img src="https://img.shields.io/github/stars/personalrobotics/sscbirrt?style=flat-square&color=yellow">
+- https://github.com/CoMMALab/pyroffi <img src="https://img.shields.io/github/stars/CoMMALab/pyroffi?style=flat-square&color=yellow"> A Python Library for Accelerated Rigid Body Motion Planning using JAX's FFI (Foreign Function Interface), branching off pyroki
+- https://github.com/CoMMALab/SPaSM <img src="https://img.shields.io/github/stars/CoMMALab/SPaSM?style=flat-square&color=yellow"> GPU-Powered Sequential Manipulation in Milliseconds using JAX
+- https://github.com/CoMMALab/pakr <img src="https://img.shields.io/github/stars/CoMMALab/pakr?style=flat-square&color=yellow"> Batched kinodynamic rrt planner with MJX
+- https://github.com/personalrobotics/sscbirrt <img src="https://img.shields.io/github/stars/personalrobotics/sscbirrt?style=flat-square&color=yellow"> CBiRRT motion planner with Task Space Region (TSR) constraints
 
 ## Motion planning: Agentic
 - https://github.com/google-deepmind/mujoco_playground/tree/main/mujoco_playground/tasks/agentic <img src="https://img.shields.io/github/stars/google-deepmind/mujoco_playground?style=flat-square&color=yellow"> Sim2Real VLM Robot Manipulation
@@ -502,11 +529,13 @@ Eg:
 - https://github.com/zniihgnexy/niryo_project <img src="https://img.shields.io/github/stars/zniihgnexy/niryo_project?style=flat-square&color=yellow"> MuJoCo + LLM
 - https://github.com/shaoanlu/llm_mjx_go1_playground <img src="https://img.shields.io/github/stars/shaoanlu/llm_mjx_go1_playground?style=flat-square&color=yellow"> MJX + LLM
 - https://github.com/ShaoxiongYao/simpact <img src="https://img.shields.io/github/stars/ShaoxiongYao/simpact?style=flat-square&color=yellow"> MuJoCo rollout + VLM
+- https://github.com/kandapagari/fmr-robot-learning-labs <img src="https://img.shields.io/github/stars/kandapagari/fmr-robot-learning-labs?style=flat-square&color=yellow">
 
 # Control
 - https://mujoco.readthedocs.io/en/stable/programming/simulation.html#state-and-control
 - [![](https://img.shields.io/badge/MJ-PID-gray?style=flat-square&logo=markdown)](https://github.com/google-deepmind/mujoco/blob/main/plugin/actuator/README.md)
 - [![](https://img.shields.io/badge/MJ-LQR-gray?style=flat-square&logo=googlecolab)](https://colab.research.google.com/github/google-deepmind/mujoco/blob/main/python/LQR.ipynb)
+  - https://github.com/MahanFathi/iLQG-MuJoCo <img src="https://img.shields.io/github/stars/MahanFathi/iLQG-MuJoCo?style=flat-square&color=yellow">
 - [MuJoCo Bootcamp, Prof. Pranav Bhounsule](https://pab47.github.io/mujoco.html) [![](https://img.shields.io/badge/Videos-red?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/playlist?list=PLc7bpbeTIk758Ad3fkSywdxHWpBh9PM0G)
 - https://github.com/google-deepmind/dm_robotics
   - https://github.com/JeanElsner/dm_robotics_panda
@@ -520,14 +549,14 @@ Eg:
 - https://github.com/jdj2261/Simple-Mujoco-Sim/tree/master/controllers <img src="https://img.shields.io/github/stars/jdj2261/Simple-Mujoco-Sim?style=flat-square&color=yellow">
 - https://github.com/DavidPL1/mujoco_ik_control <img src="https://img.shields.io/github/stars/DavidPL1/mujoco_ik_control?style=flat-square&color=yellow">
 - https://github.com/TrossenRobotics/trossen_arm_mujoco <img src="https://img.shields.io/github/stars/TrossenRobotics/trossen_arm_mujoco?style=flat-square&color=yellow">
-- https://github.com/rohit-kumar-j/SPD_Controller_Mujoco <img src="https://img.shields.io/github/stars/rohit-kumar-j/SPD_Controller_Mujoco?style=flat-square&color=yellow">
+- https://github.com/rohit-kumar-j/SPD_Controller_Mujoco <img src="https://img.shields.io/github/stars/rohit-kumar-j/SPD_Controller_Mujoco?style=flat-square&color=yellow"> Stable proportional-derivative controllers
+- https://github.com/kyrovia/ctc_controller <img src="https://img.shields.io/github/stars/kyrovia/ctc_controller?style=flat-square&color=yellow"> Computed torque control (CTC) for robot arms in C++. Pinocchio inverse dynamics
 - https://github.com/peterdavidfagan/mujoco_controllers <img src="https://img.shields.io/github/stars/peterdavidfagan/mujoco_controllers?style=flat-square&color=yellow">
 - https://github.com/aaronjohnsabu1999/flexiforce <img src="https://img.shields.io/github/stars/aaronjohnsabu1999/flexiforce?style=flat-square&color=yellow">
 - https://github.com/ian-chuang/Manipulator-Mujoco <img src="https://img.shields.io/github/stars/ian-chuang/Manipulator-Mujoco?style=flat-square&color=yellow">
 - https://github.com/EladSharony/DiffMjStep <img src="https://img.shields.io/github/stars/EladSharony/DiffMjStep?style=flat-square&color=yellow"> Differentiable MuJoCo Dynamics
 - https://github.com/jsll/MuJoCo-simulating-prehensile-pushing <img src="https://img.shields.io/github/stars/jsll/MuJoCo-simulating-prehensile-pushing?style=flat-square&color=yellow">
 - https://github.com/rohanpsingh/mc_mujoco <img src="https://img.shields.io/github/stars/rohanpsingh/mc_mujoco?style=flat-square&color=yellow">
-- https://github.com/MahanFathi/iLQG-MuJoCo <img src="https://img.shields.io/github/stars/MahanFathi/iLQG-MuJoCo?style=flat-square&color=yellow">
 - https://github.com/tenfoldpaper/multipanda_ros2 <img src="https://img.shields.io/github/stars/tenfoldpaper/multipanda_ros2?style=flat-square&color=yellow">
 - https://github.com/adubredu/KinodynamicFabrics.jl <img src="https://img.shields.io/github/stars/adubredu/KinodynamicFabrics.jl?style=flat-square&color=yellow">
 - https://github.com/tud-amr/fabrics/tree/ft-mujoco-example <img src="https://img.shields.io/github/stars/tud-amr/fabrics?style=flat-square&color=yellow"> Collision avoidance
@@ -562,6 +591,7 @@ Eg:
 - https://github.com/Joohwan-Seo/GUFIC_mujoco <img src="https://img.shields.io/github/stars/Joohwan-Seo/GUFIC_mujoco?style=flat-square&color=yellow"> Geometric Unified Force Impedance Control
 - https://github.com/Autrio/MuJoCo-Dual-Arm <img src="https://img.shields.io/github/stars/Autrio/MuJoCo-Dual-Arm?style=flat-square&color=yellow">
   - https://dualarmvil.github.io/Dual-Arm-VIL - https://arxiv.org/abs/2410.19712
+- https://github.com/kyrovia/joint_impedance_controller <img src="https://img.shields.io/github/stars/kyrovia/joint_impedance_controller?style=flat-square&color=yellow">
 
 # MPC
 - https://github.com/google-deepmind/mujoco_mpc <img src="https://img.shields.io/github/stars/google-deepmind/mujoco_mpc?style=flat-square&color=yellow"> <img src="https://img.shields.io/github/languages/top/google-deepmind/mujoco_mpc">
@@ -621,7 +651,7 @@ Eg:
 - https://github.com/fendouai/awesome-embodied-ai - Curated index of robot-learning simulation tools, datasets, models and benchmarks.
 - https://robosimstudio.github.io - https://github.com/robosimstudio/robosimstudio <img src="https://img.shields.io/github/stars/robosimstudio/robosimstudio?style=flat-square&color=yellow">
 
-# Reinforcement Learning (RL in Brax, dm_control, Mujoco Playground, mjlab, gymnasium, etc.)
+# Reinforcement Learning (RL in Batch (CPU), Brax, dm_control, Playground, mjlab, gymnasium, etc.)
 - https://research.mels.ai/ide
 - https://github.com/google/brax <img src="https://img.shields.io/github/stars/google/brax?style=flat-square&color=yellow">
 - https://github.com/google-deepmind/dm_control <img src="https://img.shields.io/github/stars/google-deepmind/dm_control?style=flat-square&color=yellow"> [![](https://img.shields.io/badge/DeepMind--Control--Suite-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/rAai4QzcYbs)
@@ -631,6 +661,7 @@ Eg:
   - https://github.com/unitreerobotics/unitree_rl_mjlab <img src="https://img.shields.io/github/stars/unitreerobotics/unitree_rl_mjlab?style=flat-square&color=yellow">
 - https://github.com/MichalBortkiewicz/JaxGCRL <img src="https://img.shields.io/github/stars/MichalBortkiewicz/JaxGCRL?style=flat-square&color=yellow">
   - https://github.com/wang-kevin3290/scaling-crl <img src="https://img.shields.io/github/stars/wang-kevin3290/scaling-crl?style=flat-square&color=yellow">
+- https://github.com/kevinzakka/mjbatch <img src="https://img.shields.io/github/stars/kevinzakka/mjbatch?style=flat-square&color=yellow">
 - https://github.com/dvalenciar/ReinforceUI-Studio <img src="https://img.shields.io/github/stars/dvalenciar/ReinforceUI-Studio?style=flat-square&color=yellow">
 - https://github.com/Scitator/catalyst-rl-framework <img src="https://img.shields.io/github/stars/Scitator/catalyst-rl-framework?style=flat-square&color=yellow">
 - https://github.com/Farama-Foundation/Gymnasium-Robotics <img src="https://img.shields.io/github/stars/Farama-Foundation/Gymnasium-Robotics?style=flat-square&color=yellow">
@@ -751,10 +782,13 @@ Eg:
 ## RL: Underactuated-Biped Walking
 - [![](https://img.shields.io/badge/MJ-Playground--Bipedal-gray?style=flat-square&logo=googlecolab)](https://colab.research.google.com/github/google-deepmind/mujoco_playground/blob/main/learning/notebooks/locomotion.ipynb#scrollTo=26o77FfWXvVp)
 - https://github.com/rohanpsingh/LearningHumanoidWalking <img src="https://img.shields.io/github/stars/rohanpsingh/LearningHumanoidWalking?style=flat-square&color=yellow">
+- https://github.com/sesteban951/halo-latent-locomotion <img src="https://img.shields.io/github/stars/sesteban951/halo-latent-locomotion?style=flat-square&color=yellow">
 - https://github.com/BDX-R/BDX-R-MjLab <img src="https://img.shields.io/github/stars/BDX-R/BDX-R-MjLab?style=flat-square&color=yellow">
+- https://github.com/pollen-robotics/microduck_rl <img src="https://img.shields.io/github/stars/pollen-robotics/microduck_rl?style=flat-square&color=yellow">
 - https://github.com/spaethli/biped_hrl <img src="https://img.shields.io/github/stars/spaethli/biped_hrl?style=flat-square&color=yellow">
 - https://github.com/Vottivott/microduck-playground <img src="https://img.shields.io/github/stars/Vottivott/microduck-playground?style=flat-square&color=yellow">
 - https://github.com/AungKaung1928/microduck-rl <img src="https://img.shields.io/github/stars/AungKaung1928/microduck-rl?style=flat-square&color=yellow">
+- https://github.com/tailong-wu/microduck-mjbatch <img src="https://img.shields.io/github/stars/tailong-wu/microduck-mjbatch?style=flat-square&color=yellow">
 
 ## RL: Underactuated-Quadruped
 - [![](https://img.shields.io/badge/MJ-Playground--Quadrupedal-gray?style=flat-square&logo=googlecolab)](https://colab.research.google.com/github/google-deepmind/mujoco_playground/blob/main/learning/notebooks/locomotion.ipynb#scrollTo=_R01tjWfI-i6)
@@ -797,7 +831,6 @@ Eg:
 - https://github.com/RobotControlStack/duobench <img src="https://img.shields.io/github/stars/RobotControlStack/duobench?style=flat-square&color=yellow">
 - https://github.com/apple-aiml-research/ml-halo <img src="https://img.shields.io/github/stars/apple-aiml-research/ml-halo?style=flat-square&color=yellow">
 - https://github.com/NVlabs/Optimus <img src="https://img.shields.io/github/stars/NVlabs/Optimus?style=flat-square&color=yellow">
-- https://github.com/princeton-vl/FetchBench-Imit <img src="https://img.shields.io/github/stars/princeton-vl/FetchBench-Imit?style=flat-square&color=yellow">
 - https://github.com/yzqin/dexmv-learn <img src="https://img.shields.io/github/stars/yzqin/dexmv-learn?style=flat-square&color=yellow">
 - https://github.com/yzqin/dexmv-sim <img src="https://img.shields.io/github/stars/yzqin/dexmv-sim?style=flat-square&color=yellow">
 - https://github.com/facebookresearch/TCDM <img src="https://img.shields.io/github/stars/facebookresearch/TCDM?style=flat-square&color=yellow">
@@ -830,6 +863,7 @@ Eg:
 - https://github.com/GalaxyGeneralRobotics/OpenTrack <img src="https://img.shields.io/github/stars/GalaxyGeneralRobotics/OpenTrack?style=flat-square&color=yellow">
 - https://github.com/omarrayyann/TeleDex <img src="https://img.shields.io/github/stars/omarrayyann/TeleDex?style=flat-square&color=yellow">
 - https://github.com/BotRunner64/Teleopit <img src="https://img.shields.io/github/stars/BotRunner64/Teleopit?style=flat-square&color=yellow">
+- https://github.com/sesteban951/shooting-for-contact <img src="https://img.shields.io/github/stars/sesteban951/shooting-for-contact?style=flat-square&color=yellow">
 
 # Rendering
 
@@ -905,6 +939,7 @@ with Xvfb(width=720, height=4801080) as xvfb: # -> xvfb will delete its own lock
   - https://github.com/chungmin99/ballpark <img src="https://img.shields.io/github/stars/chungmin99/ballpark?style=flat-square&color=yellow">  
   - https://github.com/NVlabs/curobo/tree/main/curobo/_src/geom/sphere_fit <img src="https://img.shields.io/github/stars/NVlabs/curobo?style=flat-square&color=yellow">
     - https://nvlabs.github.io/curobo/latest/reference/sphere_fitting.html
+  - https://github.com/NVlabs/Fabrics/blob/main/src/fabrics_sim/utils/sphere_gen.py <img src="https://img.shields.io/github/stars/NVlabs/Fabrics?style=flat-square&color=yellow"> Fittinga sphere-based collision model to robot links using CMA-ES
   - https://github.com/HIRO-group/MorphIt-1 <img src="https://img.shields.io/github/stars/HIRO-group/MorphIt-1?style=flat-square&color=yellow">
   - https://github.com/IRMV-Manipulation-Group/SpherizedURDFGenerator <img src="https://img.shields.io/github/stars/IRMV-Manipulation-Group/SpherizedURDFGenerator?style=flat-square&color=yellow">
 - https://github.com/martius-lab/lodos <img src="https://img.shields.io/github/stars/martius-lab/lodos?style=flat-square&color=yellow"> A research codebase for running massively parallelized simulations of rigid-body dynamics with collision detection
