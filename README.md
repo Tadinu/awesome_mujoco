@@ -138,6 +138,7 @@
 - https://github.com/microcosmAI/PITA-Procedural-and-Iterative-Terrain-Assembly <img src="https://img.shields.io/github/stars/microcosmAI/PITA-Procedural-and-Iterative-Terrain-Assembly?style=flat-square&color=yellow"> - [Paper](https://cogsci-journal.uni-osnabrueck.de/pita)
 - https://github.com/Rhoban/onshape-to-robot <img src="https://img.shields.io/github/stars/rhoban/onshape-to-robot?style=flat-square&color=yellow">
   - https://github.com/rhoban/onshape-to-robot-examples <img src="https://img.shields.io/github/stars/rhoban/onshape-to-robot-examples?style=flat-square&color=yellow">
+- https://github.com/joonhyung-lee/fmb-mujoco <img src="https://img.shields.io/github/stars/joonhyung-lee/fmb-mujoco?style=flat-square&color=yellow"> Functional Manipulation Benchmark (FMB)
 
 ### - Models: Programming Update
 - https://mujoco.readthedocs.io/en/latest/programming/simulation.html#mjmodel-changes - [Issue](https://github.com/google-deepmind/mujoco_warp/issues/893)
@@ -494,7 +495,10 @@ Eg:
 - https://github.com/bdaiinstitute/jacta-manipulation <img src="https://img.shields.io/github/stars/bdaiinstitute/jacta-manipulation?style=flat-square&color=yellow"> Dexterous + Whole-body planning
 - https://github.com/adlarkin/mjpl <img src="https://img.shields.io/github/stars/adlarkin/mjpl?style=flat-square&color=yellow"> utilizing [mink](https://github.com/kevinzakka/mink)
 - https://github.com/wisdomagboh/multi-object-grasping <img src="https://img.shields.io/github/stars/wisdomagboh/multi-object-grasping?style=flat-square&color=yellow"> https://sites.google.com/view/multi-object-grasping
-- https://github.com/personalrobotics/sscbirrt <img src="https://img.shields.io/github/stars/personalrobotics/sscbirrt?style=flat-square&color=yellow">
+- https://github.com/CoMMALab/pyroffi <img src="https://img.shields.io/github/stars/CoMMALab/pyroffi?style=flat-square&color=yellow"> A Python Library for Accelerated Rigid Body Motion Planning using JAX's FFI (Foreign Function Interface), branching off pyroki
+- https://github.com/CoMMALab/SPaSM <img src="https://img.shields.io/github/stars/CoMMALab/SPaSM?style=flat-square&color=yellow"> GPU-Powered Sequential Manipulation in Milliseconds using JAX
+- https://github.com/CoMMALab/pakr <img src="https://img.shields.io/github/stars/CoMMALab/pakr?style=flat-square&color=yellow"> Batched kinodynamic rrt planner with MJX
+- https://github.com/personalrobotics/sscbirrt <img src="https://img.shields.io/github/stars/personalrobotics/sscbirrt?style=flat-square&color=yellow"> CBiRRT motion planner with Task Space Region (TSR) constraints
 
 ## Motion planning: Agentic
 - https://github.com/google-deepmind/mujoco_playground/tree/main/mujoco_playground/tasks/agentic <img src="https://img.shields.io/github/stars/google-deepmind/mujoco_playground?style=flat-square&color=yellow"> Sim2Real VLM Robot Manipulation
@@ -751,6 +755,7 @@ Eg:
 ## RL: Underactuated-Biped Walking
 - [![](https://img.shields.io/badge/MJ-Playground--Bipedal-gray?style=flat-square&logo=googlecolab)](https://colab.research.google.com/github/google-deepmind/mujoco_playground/blob/main/learning/notebooks/locomotion.ipynb#scrollTo=26o77FfWXvVp)
 - https://github.com/rohanpsingh/LearningHumanoidWalking <img src="https://img.shields.io/github/stars/rohanpsingh/LearningHumanoidWalking?style=flat-square&color=yellow">
+- https://github.com/sesteban951/halo-latent-locomotion <img src="https://img.shields.io/github/stars/sesteban951/halo-latent-locomotion?style=flat-square&color=yellow">
 - https://github.com/BDX-R/BDX-R-MjLab <img src="https://img.shields.io/github/stars/BDX-R/BDX-R-MjLab?style=flat-square&color=yellow">
 - https://github.com/spaethli/biped_hrl <img src="https://img.shields.io/github/stars/spaethli/biped_hrl?style=flat-square&color=yellow">
 - https://github.com/Vottivott/microduck-playground <img src="https://img.shields.io/github/stars/Vottivott/microduck-playground?style=flat-square&color=yellow">
@@ -797,7 +802,6 @@ Eg:
 - https://github.com/RobotControlStack/duobench <img src="https://img.shields.io/github/stars/RobotControlStack/duobench?style=flat-square&color=yellow">
 - https://github.com/apple-aiml-research/ml-halo <img src="https://img.shields.io/github/stars/apple-aiml-research/ml-halo?style=flat-square&color=yellow">
 - https://github.com/NVlabs/Optimus <img src="https://img.shields.io/github/stars/NVlabs/Optimus?style=flat-square&color=yellow">
-- https://github.com/princeton-vl/FetchBench-Imit <img src="https://img.shields.io/github/stars/princeton-vl/FetchBench-Imit?style=flat-square&color=yellow">
 - https://github.com/yzqin/dexmv-learn <img src="https://img.shields.io/github/stars/yzqin/dexmv-learn?style=flat-square&color=yellow">
 - https://github.com/yzqin/dexmv-sim <img src="https://img.shields.io/github/stars/yzqin/dexmv-sim?style=flat-square&color=yellow">
 - https://github.com/facebookresearch/TCDM <img src="https://img.shields.io/github/stars/facebookresearch/TCDM?style=flat-square&color=yellow">
@@ -830,6 +834,7 @@ Eg:
 - https://github.com/GalaxyGeneralRobotics/OpenTrack <img src="https://img.shields.io/github/stars/GalaxyGeneralRobotics/OpenTrack?style=flat-square&color=yellow">
 - https://github.com/omarrayyann/TeleDex <img src="https://img.shields.io/github/stars/omarrayyann/TeleDex?style=flat-square&color=yellow">
 - https://github.com/BotRunner64/Teleopit <img src="https://img.shields.io/github/stars/BotRunner64/Teleopit?style=flat-square&color=yellow">
+- https://github.com/sesteban951/shooting-for-contact <img src="https://img.shields.io/github/stars/sesteban951/shooting-for-contact?style=flat-square&color=yellow">
 
 # Rendering
 
