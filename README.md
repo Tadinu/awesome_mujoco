@@ -778,6 +778,7 @@ Eg:
 - https://github.com/Khrylx/RFC <img src="https://img.shields.io/github/stars/Khrylx/RFC?style=flat-square&color=yellow">
 - https://github.com/ZhengyiLuo/UHC <img src="https://img.shields.io/github/stars/ZhengyiLuo/UHC?style=flat-square&color=yellow">
 - https://github.com/ZhengyiLuo/SMPLSim <img src="https://img.shields.io/github/stars/ZhengyiLuo/SMPLSim?style=flat-square&color=yellow">
+- https://digitaltwinsecurity.ai/robotics-safety-index/ - Benchmark of seven published walking controllers for the Unitree G1, each run through the same errand 900 times in MuJoCo, with the results files.
 
 ## RL: Underactuated-Biped Walking
 - [![](https://img.shields.io/badge/MJ-Playground--Bipedal-gray?style=flat-square&logo=googlecolab)](https://colab.research.google.com/github/google-deepmind/mujoco_playground/blob/main/learning/notebooks/locomotion.ipynb#scrollTo=26o77FfWXvVp)
