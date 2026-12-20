@@ -85,6 +85,7 @@
 
 ## Rollout: Batch
 - https://github.com/kevinzakka/mjbatch <img src="https://img.shields.io/github/stars/kevinzakka/mjbatch?style=flat-square&color=yellow"> already integrated into MJ
+- https://github.com/nazeeh111/Motion-ID <img src="https://img.shields.io/github/stars/nazeeh111/Motion-ID?style=flat-square&color=yellow"> Fits executable actuator models to command and motion recordings, then replays them in MuJoCo or batched PyTorch.
   - https://mujoco.readthedocs.io/en/stable/python.html#batch
   - https://mujoco.readthedocs.io/en/stable/programming/simulation.html#sibatch
   - https://mujoco.readthedocs.io/en/stable/APIreference/APIfunctions.html#batchedsimulation
