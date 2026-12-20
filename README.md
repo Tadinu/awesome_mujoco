@@ -839,6 +839,7 @@ Eg:
 - https://github.com/kristery/dex-affordance <img src="https://img.shields.io/github/stars/kristery/dex-affordance?style=flat-square&color=yellow">
 - https://github.com/NYU-robot-learning/DIME-Models https://github.com/NYU-robot-learning/dime_env <img src="https://img.shields.io/github/stars/NYU-robot-learning/DIME-Models?style=flat-square&color=yellow">
 - https://github.com/zerchen/vividex_mujoco <img src="https://img.shields.io/github/stars/zerchen/vividex_mujoco?style=flat-square&color=yellow">
+- https://github.com/chaizedong73-arch/panda-bc-closed-loop <img src="https://img.shields.io/github/stars/chaizedong73-arch/panda-bc-closed-loop?style=flat-square&color=yellow"> Reproducible CPU-only low-dim BC + deterministic MuJoCo 4.1 eval harness (pick-and-place & push, frequency alignment, delay compensation, content-addressed QC manifest)
 
 - https://github.com/CLICKPCLICK/modo-sim <img src="https://img.shields.io/github/stars/CLICKPCLICK/modo-sim?style=flat-square&color=yellow"> Push-T and Push-L tasks (Gymnasium), expert datasets, Diffusion Policy baseline, and a benchmark that checks whether learned world models rank policies like physics
 
