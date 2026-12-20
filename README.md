@@ -363,6 +363,7 @@ Eg:
 - https://github.com/based-robotics/mujoco-sysid <img src="https://img.shields.io/github/stars/based-robotics/mujoco-sysid?style=flat-square&color=yellow">
 - https://github.com/WhymustIhaveaname/R4R <img src="https://img.shields.io/github/stars/WhymustIhaveaname/R4R?style=flat-square&color=yellow"> - https://arxiv.org/abs/2607.24079 -> Effective PD gains and joint inertia that depend on the simulation timestep, tested in MuJoCo, MuJoCo Warp and Isaac Sim
 - https://github.com/kevinzakka/mjbatch/blob/main/examples/rizon_inertia.py <img src="https://img.shields.io/github/stars/kevinzakka/mjbatch?style=flat-square&color=yellow"> Damped Gauss–Newton fits a Rizon arm's inertial parameters to synthetic motion data
+- https://github.com/nazeeh111/Motion-ID <img src="https://img.shields.io/github/stars/nazeeh111/Motion-ID?style=flat-square&color=yellow"> Fits executable actuator models to command and motion recordings, then replays them in MuJoCo or batched PyTorch.
 
 # Hardware compatibility
 - https://github.com/google-deepmind/dm_robotics <img src="https://img.shields.io/github/stars/google-deepmind/dm_robotics?style=flat-square&color=yellow"> C++, Python
