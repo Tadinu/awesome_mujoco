@@ -402,6 +402,7 @@ Eg:
 - https://mujoco.readthedocs.io/en/stable/computation/index.html#general-framework
 - https://mujoco.readthedocs.io/en/stable/programming/simulation.html#forward-dynamics
 - https://mujoco.readthedocs.io/en/stable/programming/simulation.html#inverse-dynamics
+  - https://mujoco.readthedocs.io/en/latest/computation/index.html#inverse-dynamics-and-optimization
 - https://mujoco.readthedocs.io/en/stable/programming/simulation.html#jacobians
 - `qvel, qacc`'s frames: https://github.com/google-deepmind/mujoco/issues/691
 - `mj_objectVelocity(), mj_objectAcceleration()`'s frames: https://mujoco.readthedocs.io/en/stable/programming/simulation.html#coordinate-frames-and-transformations
