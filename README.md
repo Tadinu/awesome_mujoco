@@ -570,6 +570,7 @@ Eg:
 - https://github.com/tomoya-yamanokuchi/disf-official <img src="https://img.shields.io/github/stars/tomoya-yamanokuchi/disf-official?style=flat-square&color=yellow">
 - https://reflexivegrasp.github.io - https://arxiv.org/abs/2509.15876
 - https://github.com/byu-rad-lab/baloo-mujoco-sim/tree/main/src/baloo_mujoco_sim/controllers <img src="https://img.shields.io/github/stars/byu-rad-lab/baloo-mujoco-sim?style=flat-square&color=yellow">
+- https://github.com/abdumutalipabay0/itwalks <img src="https://img.shields.io/github/stars/abdumutalipabay0/itwalks?style=flat-square&color=yellow"> Finds a gait for any legged MJCF/URDF with CMA-ES on `mujoco.rollout` (CPU) and names the smallest hobby servo that can walk it
 
 ## - Control: Cartesian EE with Mocap using refsite & weld (handy but [specialized/non-versatile](https://github.com/google-deepmind/mujoco/discussions/1965#discussioncomment-10746639)) - [Alternatives](https://github.com/google-deepmind/mujoco/discussions/378#discussioncomment-3124521)
 - [Site transmission](https://mujoco.readthedocs.io/en/stable/computation/index.html#transmission)
