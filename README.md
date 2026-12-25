@@ -52,6 +52,7 @@
 - MJX Viewer: https://github.com/google-deepmind/mujoco/blob/main/mjx/mujoco/mjx/viewer.py
 - https://github.com/google-deepmind/mujoco/issues/2813
 - https://github.com/google/brax <img src="https://img.shields.io/github/stars/google/brax?style=flat-square&color=yellow"> Massively parallel rigidbody physics simulation on accelerator hardware
+- https://github.com/sailab-ai/NablaEngine <img src="https://img.shields.io/github/stars/sailab-ai/NablaEngine?style=flat-square&color=yellow"> Fast, exact simulation gradients: a differentiable GPU physics engine with JAX and PyTorch interfaces.
 - https://github.com/gbionics/jaxsim <img src="https://img.shields.io/github/stars/gbionics/jaxsim?style=flat-square&color=yellow"> A differentiable physics engine and multibody dynamics library for control and robot learning
 - https://github.com/patsyuk03/MJX_Tutorial <img src="https://img.shields.io/github/stars/patsyuk03/MJX_Tutorial?style=flat-square&color=yellow">
 - https://github.com/martius-lab/diffmjx <img src="https://img.shields.io/github/stars/martius-lab/diffmjx?style=flat-square&color=yellow"> Informative contact gradients for MuJoCo XLA
@@ -658,6 +659,7 @@ Eg:
 - https://research.mels.ai/ide
 - https://github.com/google/brax <img src="https://img.shields.io/github/stars/google/brax?style=flat-square&color=yellow">
 - https://github.com/google-deepmind/dm_control <img src="https://img.shields.io/github/stars/google-deepmind/dm_control?style=flat-square&color=yellow"> [![](https://img.shields.io/badge/DeepMind--Control--Suite-red?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/rAai4QzcYbs)
+  - https://github.com/sailab-ai/MoSim <img src="https://img.shields.io/github/stars/sailab-ai/MoSim?style=flat-square&color=yellow">
 - https://github.com/google-deepmind/mujoco_playground <img src="https://img.shields.io/github/stars/google-deepmind/mujoco_playground?style=flat-square&color=yellow">
   - https://github.com/mujocolab/mjlab <img src="https://img.shields.io/github/stars/mujocolab/mjlab?style=flat-square&color=yellow"> - [Show/Tell](https://github.com/mujocolab/mjlab/discussions/categories/show-and-tell)
     - https://github.com/mujocolab/mjlab_playground <img src="https://img.shields.io/github/stars/mujocolab/mjlab_playground?style=flat-square&color=yellow">
@@ -858,6 +860,9 @@ Eg:
 - https://github.com/YanjieZe/GMR <img src="https://img.shields.io/github/stars/YanjieZe/GMR?style=flat-square&color=yellow">
   - https://github.com/YanjieZe/TWIST <img src="https://img.shields.io/github/stars/YanjieZe/TWIST?style=flat-square&color=yellow"> - [TwistData](https://twist-data.github.io)
   - https://github.com/amazon-far/TWIST2 <img src="https://img.shields.io/github/stars/amazon-far/TWIST2?style=flat-square&color=yellow">
+- https://github.com/sailab-ai/NablaEngine <img src="https://img.shields.io/github/stars/sailab-ai/NablaEngine?style=flat-square&color=yellow">
+  - https://github.com/sailab-ai/NablaMimic <img src="https://img.shields.io/github/stars/sailab-ai/NablaMimic?style=flat-square&color=yellow">
+  - https://github.com/sailab-ai/NablaPO <img src="https://img.shields.io/github/stars/sailab-ai/NablaPO?style=flat-square&color=yellow">
 - https://github.com/facebookresearch/spider <img src="https://img.shields.io/github/stars/facebookresearch/spider?style=flat-square&color=yellow">
 - https://github.com/malik-group/do-as-i-do/tree/main/retargeting <img src="https://img.shields.io/github/stars/malik-group/do-as-i-do?style=flat-square&color=yellow"> MJW
 - https://github.com/chungmin99/pyroki/tree/main/examples <img src="https://img.shields.io/github/stars/chungmin99/pyroki?style=flat-square&color=yellow"> JAX
