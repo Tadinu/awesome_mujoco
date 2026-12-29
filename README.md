@@ -108,6 +108,7 @@
 - https://github.com/HiroIshida/mujoco-xml-editor <img src="https://img.shields.io/github/stars/HiroIshida/mujoco-xml-editor?style=flat-square&color=yellow">
 - https://github.com/dtorre38/mujoco-xml-creator <img src="https://img.shields.io/github/stars/dtorre38/mujoco-xml-creator?style=flat-square&color=yellow">
 - https://github.com/ericzhubonnie-glitch/mjcf-doctor <img src="https://img.shields.io/github/stars/ericzhubonnie-glitch/mjcf-doctor?style=flat-square&color=yellow"> — linter for the silent failures: dead collision masks, over-soft solref, inertia off by 10^6
+- https://github.com/outprinted/outprinted <img src="https://img.shields.io/github/stars/outprinted/outprinted?style=flat-square&color=yellow"> — open-source parametric CAD desktop app (build123d) with local MuJoCo physics ("Try it") for simulating articulated 3D-printable mechanisms before printing
 
 ## MJCF: Schema
 - https://github.com/google-deepmind/mujoco/issues/6
