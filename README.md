@@ -26,6 +26,7 @@
 - https://github.com/markusgrotz/mujoco-scene-editor <img src="https://img.shields.io/github/stars/markusgrotz/mujoco-scene-editor?style=flat-square&color=yellow">
 - https://imchong.github.io/Robot_Retarget_Online - https://github.com/ImChong/Robot_Retarget_Online <img src="https://img.shields.io/github/stars/ImChong/Robot_Retarget_Online?style=flat-square&color=yellow">
 - https://imchong.github.io/Robot_Learning_Sim2Sim_Online
+- https://dexorarobotics.com/workshop Pick parts for a three-joint robot arm, tune its PID gains and pass a reach test with a payload
 
 # WASM
 - https://github.com/Vector-Wangel/MuJoCo-GS-Web <img src="https://img.shields.io/github/stars/Vector-Wangel/MuJoCo-GS-Web?style=flat-square&color=yellow"> - https://worldlabs.ai/labs/showcase/mujoco-gs-web
