@@ -1,5 +1,12 @@
 > NOTE: Please use the "Outline" menu button (three horizontal lines with bullets) at the top right of README for easy navigation!
 
+### 📌 Submission Guidelines
+
+> * **Community Welcome**: Thank you for contributing! Any original resource that helps students and the broader community work with MuJoCo is greatly appreciated.
+> * **Curated Quality:** Given the rapid advancements in AI code generation tools, we have to be selective when accepting new resources.
+> * **No Commercial Ads:** Please refrain from submitting pull requests or issues primarily intended to advertise commercial products.
+> * **Free & Accessible:** All shared resources should ideally feature free-to-use licenses and remain easily accessible to the community.
+
 # Awesome MuJoCo
 - https://github.com/google-deepmind/mujoco <img src="https://img.shields.io/github/stars/google-deepmind/mujoco?style=flat-square&color=yellow">
 - https://github.com/google-deepmind/dm_control <img src="https://img.shields.io/github/stars/google-deepmind/dm_control?style=flat-square&color=yellow">
